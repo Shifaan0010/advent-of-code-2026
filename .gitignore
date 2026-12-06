@@ -1,0 +1,24 @@
+
+# Ignore everything
+*
+
+# But not these files...
+!/.gitignore
+
+!makefile
+
+!*.odin
+!*.py
+!*.c
+!*.h
+!*.go
+!*.zig
+!*.rs
+
+!Cargo.lock
+!Cargo.toml
+
+# !Makefile
+
+# ...even if they are in subdirectories
+!*/
